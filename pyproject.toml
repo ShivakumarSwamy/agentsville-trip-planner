@@ -5,6 +5,7 @@ description = "Add your description here"
 requires-python = ">=3.13"
 dependencies = [
     "json-repair==0.47.1",
+    "jupyterlab>=4.4.10",
     "numexpr==2.11.0",
     "openai==1.74.0",
     "pandas==2.3.0",
